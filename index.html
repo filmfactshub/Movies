@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Film Facts Hub</title>
+  <style>
+    /* Reset and basic styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+    }
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+    
+    /* Header */
+    header {
+      background-color: #ff2e2e;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1rem;
+      margin-top: 5px;
+      color: #fff5f5;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #1f1f1f;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      color: #f0f0f0;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ff2e2e;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 0 15px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    /* Movie Card */
+    .movie-card {
+      background-color: #1e1e1e;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .movie-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+    }
+    .movie-card img {
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+    }
+    .movie-content {
+      padding: 15px;
+    }
+    .movie-content h2 {
+      color: #ff2e2e;
+      margin-bottom: 8px;
+      font-size: 1.3rem;
+    }
+    .movie-content p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin-bottom: 5px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1f1f1f;
+      color: #ccc;
+      margin-top: 30px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+      .movie-card img {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Film Facts Hub 🎬</h1>
+    <p>Explore cool facts about movies from around the world!</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Top Movies</a>
+    <a href="#">Actors</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <!-- Movies Container -->
+  <div class="container">
+
+    <!-- Movie 1 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/51v5ZpFyaFL._AC_.jpg" alt="Inception">
+      <div class="movie-content">
+        <h2>Inception (2010)</h2>
+        <p><strong>Director:</strong> Christopher Nolan</p>
+        <p><strong>Genre:</strong> Sci-Fi, Thriller</p>
+        <p>A mind-bending thriller about dreams within dreams. Iconic spinning top scene represents reality vs dream.</p>
+      </div>
+    </div>
+
+    <!-- Movie 2 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71pTx0P4ZPL._AC_SY679_.jpg" alt="The Dark Knight">
+      <div class="movie-content">
+        <h2>The Dark Knight (2008)</h2>
+        <p><strong>Director:</strong> Christopher Nolan</p>
+        <p><strong>Genre:</strong> Action, Crime</p>
+        <p>Features Heath Ledger’s legendary Joker performance. Redefined superhero movies with deep storylines.</p>
+      </div>
+    </div>
+
+    <!-- Movie 3 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81v+U6g7XhL._AC_SY679_.jpg" alt="Avengers: Endgame">
+      <div class="movie-content">
+        <h2>Avengers: Endgame (2019)</h2>
+        <p><strong>Directors:</strong> Anthony Russo, Joe Russo</p>
+        <p><strong>Genre:</strong> Action, Adventure, Sci-Fi</p>
+        <p>Final showdown of Marvel’s Infinity Saga with 20+ superheroes. Broke numerous box office records.</p>
+      </div>
+    </div>
+
+    <!-- Movie 4 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/91kFYg4fX3L._AC_SY679_.jpg" alt="Parasite">
+      <div class="movie-content">
+        <h2>Parasite (2019)</h2>
+        <p><strong>Director:</strong> Bong Joon-ho</p>
+        <p><strong>Genre:</strong> Thriller, Drama</p>
+        <p>Won Best Picture Oscar. Explores class division with suspense, dark humor, and drama.</p>
+      </div>
+    </div>
+
+    <!-- Movie 5 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81ExhpBEbHL._AC_SY679_.jpg" alt="The Godfather">
+      <div class="movie-content">
+        <h2>The Godfather (1972)</h2>
+        <p><strong>Director:</strong> Francis Ford Coppola</p>
+        <p><strong>Genre:</strong> Crime, Drama</p>
+        <p>An epic saga of a mafia family. Considered one of the greatest films in world cinema.</p>
+      </div>
+    </div>
+
+    <!-- Movie 6 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/51T8NX6N8AL._AC_.jpg" alt="Titanic">
+      <div class="movie-content">
+        <h2>Titanic (1997)</h2>
+        <p><strong>Director:</strong> James Cameron</p>
+        <p><strong>Genre:</strong> Romance, Drama</p>
+        <p>A tragic romance aboard the doomed Titanic. Won 11 Oscars including Best Picture.</p>
+      </div>
+    </div>
+
+    <!-- Movie 7 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="Interstellar">
+      <div class="movie-content">
+        <h2>Interstellar (2014)</h2>
+        <p><strong>Director:</strong> Christopher Nolan</p>
+        <p><strong>Genre:</strong> Sci-Fi, Adventure</p>
+        <p>Explores space, time, and love. Stunning visuals with a scientific approach to black holes.</p>
+      </div>
+    </div>
+
+    <!-- Movie 8 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71aBLaC1zKL._AC_SY679_.jpg" alt="Joker">
+      <div class="movie-content">
+        <h2>Joker (2019)</h2>
+        <p><strong>Director:</strong> Todd Phillips</p>
+        <p><strong>Genre:</strong> Crime, Drama, Thriller</p>
+        <p>Origin story of the Joker. Joaquin Phoenix won Best Actor Oscar for his performance.</p>
+      </div>
+    </div>
+
+    <!-- Movie 9 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81aA7hEEykL._AC_SY679_.jpg" alt="Star Wars: A New Hope">
+      <div class="movie-content">
+        <h2>Star Wars: A New Hope (1977)</h2>
+        <p><strong>Director:</strong> George Lucas</p>
+        <p><strong>Genre:</strong> Sci-Fi, Adventure</p>
+        <p>The original Star Wars that started the epic space saga. Iconic characters and timeless story.</p>
+      </div>
+    </div>
+
+    <!-- Movie 10 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81a8yZr27BL._AC_SY679_.jpg" alt="The Shawshank Redemption">
+      <div class="movie-content">
+        <h2>The Shawshank Redemption (1994)</h2>
+        <p><strong>Director:</strong> Frank Darabont</p>
+        <p><strong>Genre:</strong> Drama</p>
+        <p>Story of hope and friendship in prison. Consistently rated as one of the greatest films ever.</p>
+      </div>
+    </div>
+
+    <!-- Movie 11 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71tbalAHYCL._AC_SY679_.jpg" alt="Forrest Gump">
+      <div class="movie-content">
+        <h2>Forrest Gump (1994)</h2>
+        <p><strong>Director:</strong> Robert Zemeckis</p>
+        <p><strong>Genre:</strong> Drama, Romance</p>
+        <p>The story of a man with a pure heart impacting history. Won 6 Oscars including Best Picture.</p>
+      </div>
+    </div>
+
+    <!-- Movie 12 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71c05lTE03L._AC_SY679_.jpg" alt="The Lion King">
+      <div class="movie-content">
+        <h2>The Lion King (1994)</h2>
+        <p><strong>Director:</strong> Roger Allers, Rob Minkoff</p>
+        <p><strong>Genre:</strong> Animation, Adventure</p>
+        <p>Animated classic with music, friendship, and a story about courage and destiny.</p>
+      </div>
+    </div>
+
+    <!-- Movie 13 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="Gladiator">
+      <div class="movie-content">
+        <h2>Gladiator (2000)</h2>
+        <p><strong>Director:</strong> Ridley Scott</p>
+        <p><strong>Genre:</strong> Action, Drama</p>
+        <p>Epic story of revenge in Ancient Rome. Russell Crowe’s iconic role as Maximus.</p>
+      </div>
+    </div>
+
+    <!-- Movie 14 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81K6b5Hn7AL._AC_SY679_.jpg" alt="Spider-Man: No Way Home">
+      <div class="movie-content">
+        <h2>Spider-Man: No Way Home (2021)</h2>
+        <p><strong>Director:</strong> Jon Watts</p>
+        <p><strong>Genre:</strong> Action, Adventure</p>
+        <p>Spider-Man multiverse adventure bringing together three generations of Peter Parker.</p>
+      </div>
+    </div>
+
+    <!-- Movie 15 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71w6M7A8pEL._AC_SY679_.jpg" alt="Black Panther">
+      <div class="movie-content">
+        <h2>Black Panther (2018)</h2>
+        <p><strong>Director:</strong> Ryan Coogler</p>
+        <p><strong>Genre:</strong> Action, Adventure</p>
+        <p>Revolutionary superhero film celebrating African culture. First superhero Oscar nomination.</p>
+      </div>
+    </div>
+
+    <!-- Movie 16 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71D5lR7DufL._AC_SY679_.jpg" alt="Wonder Woman">
+      <div class="movie-content">
+        <h2>Wonder Woman (2017)</h2>
+        <p><strong>Director:</strong> Patty Jenkins</p>
+        <p><strong>Genre:</strong> Action, Adventure</p>
+        <p>Breakthrough female superhero movie. Gal Gadot’s iconic performance inspired millions.</p>
+      </div>
+    </div>
+
+    <!-- Movie 17 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71niXI3lxlL._AC_SY679_.jpg" alt="The Matrix">
+      <div class="movie-content">
+        <h2>The Matrix (1999)</h2>
+        <p><strong>Directors:</strong> Wachowskis</p>
+        <p><strong>Genre:</strong> Sci-Fi, Action</p>
+        <p>Revolutionized sci-fi and action with bullet-time effects. A story about reality and freedom.</p>
+      </div>
+    </div>
+
+    <!-- Movie 18 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/81w+z4dM75L._AC_SY679_.jpg" alt="Avatar">
+      <div class="movie-content">
+        <h2>Avatar (2009)</h2>
+        <p><strong>Director:</strong> James Cameron</p>
+        <p><strong>Genre:</strong> Sci-Fi, Adventure</p>
+        <p>Stunning visuals and groundbreaking 3D technology. Explores Pandora and its culture.</p>
+      </div>
+    </div>
+
+    <!-- Movie 19 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/91A4fY6fwNL._AC_SY679_.jpg" alt="Dune">
+      <div class="movie-content">
+        <h2>Dune (2021)</h2>
+        <p><strong>Director:</strong> Denis Villeneuve</p>
+        <p><strong>Genre:</strong> Sci-Fi, Adventure</p>
+        <p>Epic adaptation of the sci-fi classic. Stunning cinematography and world-building.</p>
+      </div>
+    </div>
+
+    <!-- Movie 20 -->
+    <div class="movie-card">
+      <img src="https://m.media-amazon.com/images/I/71wA1jgu2gL._AC_SY679_.jpg" alt="The Lord of the Rings: The Fellowship of the Ring">
+      <div class="movie-content">
+        <h2>The Lord of the Rings: The Fellowship of the Ring (2001)</h2>
+        <p><strong>Director:</strong> Peter Jackson</p>
+        <p><strong>Genre:</strong> Fantasy, Adventure</p>
+        <p>The first part of the epic Lord of the Rings trilogy. Stunning landscapes and unforgettable characters.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Film Facts Hub | Made with ❤️ by a movie lover
+  </footer>
+
+</body>
+</html>
